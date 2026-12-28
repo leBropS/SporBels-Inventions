@@ -37,7 +37,7 @@
     {
       "y": 16,
       "x": 0,
-      "reload": 10,
+      "reload": 12,
       "recoil": 0.5,
       "shake": 1,
       "shootSound": "shootSpectre",
@@ -45,7 +45,7 @@
       "bullet": {
         "type": "basicBulletType",
         "speed": 24,
-        "damage": 25,
+        "damage": 20,
 		"buildingDamageMultiplier": 0.5,
 		"pierce": true,
 		"pierceCap": 1,
