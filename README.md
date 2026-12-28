@@ -20,6 +20,10 @@ Things added in next update (1.2.2):
 
 -Improved mod description
 
+-Nerfed F-4 Phantom (nerfed guns)
+
+-Balance to MiG-25 to make it more historically accurate (tweaked description, removed guns, minor buff to missiles)
+
 **Planned high-priority things for the mod:**
 
 -A lot of new tanks (spriting is hell fr)
